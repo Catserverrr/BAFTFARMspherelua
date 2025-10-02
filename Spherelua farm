@@ -1,0 +1,93 @@
+-- las rocas las vas a tener que destruir tu manualmente att moi
+-- baft
+-- spherelua was here
+
+
+-- remote que spawnea rocas-
+local remotedown = workspace.BoatStages.OtherStages.LightHouseStage.SpawnRocks
+remotedown:Destroy()
+
+
+local Part = Instance.new("Part")
+
+
+          -- Properties --
+
+Part.Anchored = true
+Part.BottomSurface = Enum.SurfaceType.Smooth
+Part.BrickColor = BrickColor.new([[Bright green]])
+Part.Color = Color3.new(0.294118, 0.592157, 0.294118)
+Part.Material = Enum.Material.Grass
+Part.Parent = workspace
+Part.Position = Vector3.new(-80.86, 51.6, 7985.34)
+Part.Size = Vector3.new(251, 127, 2)
+Part.TopSurface = Enum.SurfaceType.Smooth
+-- auto farm
+loadstring(game:HttpGet('https://raw.githubusercontent.com/TheRealAsu/BABFT/refs/heads/main/Source.lua'))()
+
+
+
+
+game:GetService("StarterGui"):SetCore("SendNotification",{
+Title = "Spherelua Farm",
+Text = "Script remasterizado del otro lool", 
+
+Button1 = "si",
+Button2 = "C",
+Duration = 30 
+})
+
+game:GetService("StarterGui"):SetCore("SendNotification",{
+Title = "Spherelua Farm",
+Text = "Script remasterizado del otro lool", 
+
+Button1 = "si",
+Button2 = "C",
+Duration = 30 
+})
+
+local gui = Instance.new("ScreenGui")
+gui.Name = "WONDERHOY"
+gui.Parent = game.CoreGui
+
+local lel = Instance.new("ImageLabel")
+lel.Size = UDim2.new(0.0, 100, 0.0, 100)
+lel.Position = UDim2.new(-0.127000004, 0, 0.407999992, 0)
+lel.BackgroundColor3 = Color3.new(0, 0, 0)
+lel.ImageColor3 = Color3.new(1, 1, 1)
+lel.Image = "rbxassetid://139802571757920"
+lel.ImageTransparency = 0
+lel.Parent = gui
+
+lel.BackgroundTransparency = 1 
+
+local Ring = Instance.new("ImageLabel")
+Ring.Size = UDim2.new(1.0, 0, 1.0, 0)
+Ring.Position = UDim2.new(0.0, 0, 0.0, 0)
+Ring.BackgroundColor3 = Color3.new(0, 0, 0)
+Ring.ImageColor3 = Color3.new(1, 1, 1)
+Ring.Image = "rbxassetid://122000642008823"
+Ring.ImageTransparency = 0
+Ring.Parent = lel
+
+Ring.BackgroundTransparency = 1
+
+local Orbit = Instance.new("ImageLabel")
+Orbit.Size = UDim2.new(0.0, 21, 0.0, 21)
+Orbit.Position = UDim2.new(0.0, 0, 0.0, 10)
+Orbit.BackgroundColor3 = Color3.new(0, 0, 0)
+Orbit.ImageColor3 = Color3.new(1, 1, 1)
+Orbit.Image = "rbxassetid://0"
+Orbit.ImageTransparency = 0
+Orbit.Parent = Ring
+
+Orbit.BackgroundTransparency = 1
+
+lel:TweenPosition(UDim2.new(0.458, 0, 0.408, 0), "Out", "Linear", 0.4, false)
+wait(3)
+lel:TweenPosition(UDim2.new(0.0, 9, 0.0, 190), "Out", "Sine", 0.7, false)
+
+while wait() do
+Ring.Rotation = Ring.Rotation + 1
+Orbit.Rotation = Orbit.Rotation - 1
+end 
